@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { Inter } from 'next/font/google'
 import './globals.css'
 import { ThemeProvider } from '@/components/theme-provider'
+import { DemoNotice } from '@/components/demo-notice'
 import { CartProvider } from '@/hooks/use-cart'
 import { Toaster } from "@/components/ui/toaster"
 
@@ -27,6 +28,7 @@ export default function RootLayout({
           disableTransitionOnChange
         >
           <CartProvider>
+            <DemoNotice />
             {children}
             <Toaster />
           </CartProvider>

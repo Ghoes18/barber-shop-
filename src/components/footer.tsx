@@ -57,6 +57,13 @@ export function Footer() {
             )}
           </div>
         </div>
+        
+        <div className="mt-8 pt-6 border-t border-border">
+          <p className="text-center text-sm text-muted-foreground">
+            Site desenvolvido por{' '}
+            <span className="font-medium">Gonçalo Guimarães</span>
+          </p>
+        </div>
       </div>
     </footer>
   )
